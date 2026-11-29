@@ -1,0 +1,48 @@
+# Python environment and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# Local databases and backups
+parking.db
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.dump
+*.backup
+backups/
+
+# Gate camera captures (vehicle and plate photos)
+captures/
+
+# Logs and test artifacts
+*.log
+logs/
+.coverage
+htmlcov/
+test-results/
+*.tmp
+
+# IDE and operating system files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
